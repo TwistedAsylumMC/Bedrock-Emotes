@@ -1,5 +1,5 @@
 # Bedrock Emotes
-This repository is scheduled to update every 6 hours automatically. A raw version of the emotes can be found in the [emotes.json](./emotes.json) file. There are currently 2296 emotes on the Marketplace.
+This repository is scheduled to update every 6 hours automatically. A raw version of the emotes can be found in the [emotes.json](./emotes.json) file. There are currently 2299 emotes on the Marketplace.
 | Image | Name | Author | UUID |
 |-------|------|--------|------|
 | <img src="./images/f8721633-b6e8-b55c-fe38-984f52d756bc.png" width="128" height="128" /> | /tp @RANDOM | Panascais | f8721633-b6e8-b55c-fe38-984f52d756bc |
@@ -486,6 +486,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/6c5a6dc4-fbb7-4404-9e34-eb539309e624.png" width="128" height="128" /> | Dance | A30x1 | 6c5a6dc4-fbb7-4404-9e34-eb539309e624 |
 | <img src="./images/9aac4cd3-fadf-0645-19fa-45d68f7ff204.png" width="128" height="128" /> | Dance Battle | TNTgames | 9aac4cd3-fadf-0645-19fa-45d68f7ff204 |
 | <img src="./images/918bdc1f-604c-dcf7-a756-7493502d0e11.png" width="128" height="128" /> | Dance Dance Dance! | Oreville Studios | 918bdc1f-604c-dcf7-a756-7493502d0e11 |
+| <img src="./images/6b483047-784a-4024-8570-dd6d31570aff.png" width="128" height="128" /> | Dance Like Pied Piper | Oreville Studios | 6b483047-784a-4024-8570-dd6d31570aff |
 | <img src="./images/de12940d-d437-8d7c-2097-814b4625319c.png" width="128" height="128" /> | Dance Mashup | Team Workbench | de12940d-d437-8d7c-2097-814b4625319c |
 | <img src="./images/e7144027-1b48-0bf9-176e-532d12081289.png" width="128" height="128" /> | Dance Mashup | Gamefam | e7144027-1b48-0bf9-176e-532d12081289 |
 | <img src="./images/0913010c-6823-5214-a1d5-d565c29ca4ea.png" width="128" height="128" /> | Dance Moves | Oaken | 0913010c-6823-5214-a1d5-d565c29ca4ea |
@@ -759,6 +760,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/9c939344-f9d6-4a3a-95a5-f64dd3d94e45.png" width="128" height="128" /> | Fluttering | Minecraft | 9c939344-f9d6-4a3a-95a5-f64dd3d94e45 |
 | <img src="./images/65afefb8-8406-762f-9f2c-73f500268fd9.png" width="128" height="128" /> | Flux | Blockworks | 65afefb8-8406-762f-9f2c-73f500268fd9 |
 | <img src="./images/f6d881d8-3d4e-46a4-9c35-b91ea0079cf8.png" width="128" height="128" /> | Fly Away Dance | Panascais | f6d881d8-3d4e-46a4-9c35-b91ea0079cf8 |
+| <img src="./images/ab5a62d0-55cc-42ff-8821-f4615b4f973e.png" width="128" height="128" /> | Fly Like Donkey | Oreville Studios | ab5a62d0-55cc-42ff-8821-f4615b4f973e |
 | <img src="./images/70713ffb-8bd3-d86a-0088-fb6a9a96bd0c.png" width="128" height="128" /> | Flying | Aypierre | 70713ffb-8bd3-d86a-0088-fb6a9a96bd0c |
 | <img src="./images/b3503263-1cc1-5686-c9cf-c2d580a90b0a.png" width="128" height="128" /> | Flying | Kora Studios | b3503263-1cc1-5686-c9cf-c2d580a90b0a |
 | <img src="./images/74363923-7fb1-655a-a88d-6fcb1bde1ab2.png" width="128" height="128" /> | Flying | HorizonBlocks | 74363923-7fb1-655a-a88d-6fcb1bde1ab2 |
@@ -1542,6 +1544,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/1eab3476-1a68-44d8-1151-2b5e2cfeb077.png" width="128" height="128" /> | Rizz Emote | Octovon | 1eab3476-1a68-44d8-1151-2b5e2cfeb077 |
 | <img src="./images/5cec7135-f37e-d970-4442-07b47f25d976.png" width="128" height="128" /> | Rizz Moves | Dexity | 5cec7135-f37e-d970-4442-07b47f25d976 |
 | <img src="./images/c84cae22-35cf-554d-ec1a-44fcd1679de2.png" width="128" height="128" /> | Roaaaaaaaaar! | Time Trap Studios | c84cae22-35cf-554d-ec1a-44fcd1679de2 |
+| <img src="./images/c4faddc4-deef-b7c6-7424-7b387d3cc16f.png" width="128" height="128" /> | Roar Like Shrek | Oreville Studios | c4faddc4-deef-b7c6-7424-7b387d3cc16f |
 | <img src="./images/6521948c-7d2c-4ab9-aeb4-ef535327faf7.png" width="128" height="128" /> | Roaring Like Godzilla | Minecraft | 6521948c-7d2c-4ab9-aeb4-ef535327faf7 |
 | <img src="./images/eb14723d-c74d-18d6-92a5-b32a53200fa2.png" width="128" height="128" /> | Robot | Aurrora | eb14723d-c74d-18d6-92a5-b32a53200fa2 |
 | <img src="./images/1120340a-d50a-e3bf-105f-0133a2cb07a8.png" width="128" height="128" /> | Robot | Mod Block | 1120340a-d50a-e3bf-105f-0133a2cb07a8 |

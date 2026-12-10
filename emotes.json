@@ -7122,6 +7122,17 @@
     ]
   },
   {
+    "uuid": "6b483047-784a-4024-8570-dd6d31570aff",
+    "title": "Dance Like Pied Piper",
+    "author": "Oreville Studios",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/bd634dd9-27db-421b-b146-e523be4aad92/em_dance_like_pied_piper_thumbnail_0.png",
+    "rarity": "rare",
+    "price": 660,
+    "created": "2026-12-09T22:02:34.108Z",
+    "offerId": "9f93f5d5-a560-40e8-84c2-8ee96e25ed14",
+    "keywords": null
+  },
+  {
     "uuid": "de12940d-d437-8d7c-2097-814b4625319c",
     "title": "Dance Mashup",
     "author": "Team Workbench",
@@ -11062,6 +11073,17 @@
       "Trendy",
       "Character Customization"
     ]
+  },
+  {
+    "uuid": "ab5a62d0-55cc-42ff-8821-f4615b4f973e",
+    "title": "Fly Like Donkey",
+    "author": "Oreville Studios",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/4204c891-242b-4077-aaa3-b8017a45444d/em_fly_like_donkey_thumbnail_0.png",
+    "rarity": "rare",
+    "price": 660,
+    "created": "2026-12-09T22:03:45.281Z",
+    "offerId": "b51a5cae-426b-408c-a9fd-0404cffc4c6b",
+    "keywords": null
   },
   {
     "uuid": "70713ffb-8bd3-d86a-0088-fb6a9a96bd0c",
@@ -22307,6 +22329,17 @@
       "Fun",
       "Funny"
     ]
+  },
+  {
+    "uuid": "c4faddc4-deef-b7c6-7424-7b387d3cc16f",
+    "title": "Roar Like Shrek",
+    "author": "Oreville Studios",
+    "image": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/5a34c466-69eb-4900-a0c1-22a5200f3115/em_roar_like_shrek_thumbnail_0.png",
+    "rarity": "rare",
+    "price": 660,
+    "created": "2026-12-09T22:04:29.388Z",
+    "offerId": "62f01bd7-4873-402a-8dc0-1a35518d2606",
+    "keywords": null
   },
   {
     "uuid": "6521948c-7d2c-4ab9-aeb4-ef535327faf7",
