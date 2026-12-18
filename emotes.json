@@ -4251,6 +4251,17 @@
     "keywords": null
   },
   {
+    "uuid": "3099c0e6-5bab-408f-804e-0ac62d0064c2",
+    "title": "Burn Zombie Burn",
+    "author": "Minecraft",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c7aa4f37-dcc9-48ad-bc1d-2742f7b33c38/em_embody_zombie_sunburn_thumbnail_0.png",
+    "rarity": "rare",
+    "price": null,
+    "created": "2026-12-18T00:31:44.634Z",
+    "offerId": "ef4256a6-c707-416d-8088-d8f234a21c33",
+    "keywords": null
+  },
+  {
     "uuid": "a1656439-c8a4-1aa5-fab8-1103dc792d3c",
     "title": "Bursting with Joy",
     "author": "57Digital",
@@ -7427,17 +7438,6 @@
       "Gamer",
       "Games"
     ]
-  },
-  {
-    "uuid": "3099c0e6-5bab-408f-804e-0ac62d0064c2",
-    "title": "Defrosting",
-    "author": "Minecraft",
-    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c7aa4f37-dcc9-48ad-bc1d-2742f7b33c38/em_embody_zombie_sunburn_thumbnail_0.png",
-    "rarity": "rare",
-    "price": null,
-    "created": "2026-12-18T00:31:44.634Z",
-    "offerId": "ef4256a6-c707-416d-8088-d8f234a21c33",
-    "keywords": null
   },
   {
     "uuid": "b41ff405-dfdf-d123-0a9e-5f314ed2efde",

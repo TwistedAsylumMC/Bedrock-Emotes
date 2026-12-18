@@ -294,6 +294,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/32a406ce-9df9-8925-da5c-34702f463051.png" width="128" height="128" /> | Bugged Dance | Black Arts Studios | 32a406ce-9df9-8925-da5c-34702f463051 |
 | <img src="./images/621020a8-6d6b-546e-925f-b705772eee58.png" width="128" height="128" /> | Bugged Out | Diveblocks | 621020a8-6d6b-546e-925f-b705772eee58 |
 | <img src="./images/3345ac0d-a0b1-3561-f121-cb0310290bf9.png" width="128" height="128" /> | Bumblebee Combo | Syclone Studios | 3345ac0d-a0b1-3561-f121-cb0310290bf9 |
+| <img src="./images/3099c0e6-5bab-408f-804e-0ac62d0064c2.png" width="128" height="128" /> | Burn Zombie Burn | Minecraft | 3099c0e6-5bab-408f-804e-0ac62d0064c2 |
 | <img src="./images/a1656439-c8a4-1aa5-fab8-1103dc792d3c.png" width="128" height="128" /> | Bursting with Joy | 57Digital | a1656439-c8a4-1aa5-fab8-1103dc792d3c |
 | <img src="./images/0888899c-68ff-6688-d930-43c81c9229cc.png" width="128" height="128" /> | Butterfly | MrAniman2 | 0888899c-68ff-6688-d930-43c81c9229cc |
 | <img src="./images/8fea740a-399d-ba05-c13a-847c88afff9f.png" width="128" height="128" /> | Butterfly | MrAniman2 | 8fea740a-399d-ba05-c13a-847c88afff9f |
@@ -507,7 +508,6 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/1f7da5bc-7329-0f7e-08e2-e48a1baa3fc3.png" width="128" height="128" /> | Deepest Apology | Octovon | 1f7da5bc-7329-0f7e-08e2-e48a1baa3fc3 |
 | <img src="./images/a438bf1f-fcfb-f0bc-4286-771d533497c0.png" width="128" height="128" /> | Default Dance | Big Dye Gaming | a438bf1f-fcfb-f0bc-4286-771d533497c0 |
 | <img src="./images/5a5df86b-727d-f884-305f-89a4c9738988.png" width="128" height="128" /> | Default Gamers Dance | Team Workbench | 5a5df86b-727d-f884-305f-89a4c9738988 |
-| <img src="./images/3099c0e6-5bab-408f-804e-0ac62d0064c2.png" width="128" height="128" /> | Defrosting | Minecraft | 3099c0e6-5bab-408f-804e-0ac62d0064c2 |
 | <img src="./images/b41ff405-dfdf-d123-0a9e-5f314ed2efde.png" width="128" height="128" /> | Delicious Day | Lore Studios | b41ff405-dfdf-d123-0a9e-5f314ed2efde |
 | <img src="./images/ff89ea90-0d71-4969-8037-8504addd8234.png" width="128" height="128" /> | Delulu | Dexity | ff89ea90-0d71-4969-8037-8504addd8234 |
 | <img src="./images/72dccb22-f975-4603-e05d-2c700d4c9aa6.png" width="128" height="128" /> | Demogorgon Roar | Minecraft | 72dccb22-f975-4603-e05d-2c700d4c9aa6 |
