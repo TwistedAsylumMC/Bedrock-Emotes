@@ -1,5 +1,5 @@
 # Bedrock Emotes
-This repository is scheduled to update every 6 hours automatically. A raw version of the emotes can be found in the [emotes.json](./emotes.json) file. There are currently 2299 emotes on the Marketplace.
+This repository is scheduled to update every 6 hours automatically. A raw version of the emotes can be found in the [emotes.json](./emotes.json) file. There are currently 2303 emotes on the Marketplace.
 | Image | Name | Author | UUID |
 |-------|------|--------|------|
 | <img src="./images/f8721633-b6e8-b55c-fe38-984f52d756bc.png" width="128" height="128" /> | /tp @RANDOM | Panascais | f8721633-b6e8-b55c-fe38-984f52d756bc |
@@ -507,6 +507,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/1f7da5bc-7329-0f7e-08e2-e48a1baa3fc3.png" width="128" height="128" /> | Deepest Apology | Octovon | 1f7da5bc-7329-0f7e-08e2-e48a1baa3fc3 |
 | <img src="./images/a438bf1f-fcfb-f0bc-4286-771d533497c0.png" width="128" height="128" /> | Default Dance | Big Dye Gaming | a438bf1f-fcfb-f0bc-4286-771d533497c0 |
 | <img src="./images/5a5df86b-727d-f884-305f-89a4c9738988.png" width="128" height="128" /> | Default Gamers Dance | Team Workbench | 5a5df86b-727d-f884-305f-89a4c9738988 |
+| <img src="./images/3099c0e6-5bab-408f-804e-0ac62d0064c2.png" width="128" height="128" /> | Defrosting | Minecraft | 3099c0e6-5bab-408f-804e-0ac62d0064c2 |
 | <img src="./images/b41ff405-dfdf-d123-0a9e-5f314ed2efde.png" width="128" height="128" /> | Delicious Day | Lore Studios | b41ff405-dfdf-d123-0a9e-5f314ed2efde |
 | <img src="./images/ff89ea90-0d71-4969-8037-8504addd8234.png" width="128" height="128" /> | Delulu | Dexity | ff89ea90-0d71-4969-8037-8504addd8234 |
 | <img src="./images/72dccb22-f975-4603-e05d-2c700d4c9aa6.png" width="128" height="128" /> | Demogorgon Roar | Minecraft | 72dccb22-f975-4603-e05d-2c700d4c9aa6 |
@@ -787,6 +788,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/a1f89dbd-8a54-5765-399d-df0bc15302dd.png" width="128" height="128" /> | Forgot how to walk | AriaCreations | a1f89dbd-8a54-5765-399d-df0bc15302dd |
 | <img src="./images/1d650d97-1eef-9003-3431-75ac83b27ee2.png" width="128" height="128" /> | Formal Bow | Starfish Studios | 1d650d97-1eef-9003-3431-75ac83b27ee2 |
 | <img src="./images/b690c36b-bd02-45df-a60b-00c0dbbf265f.png" width="128" height="128" /> | Found Inspiration | Minecraft | b690c36b-bd02-45df-a60b-00c0dbbf265f |
+| <img src="./images/9cf776af-20a9-40de-babf-7c5cd8476347.png" width="128" height="128" /> | Fox Dive | Minecraft | 9cf776af-20a9-40de-babf-7c5cd8476347 |
 | <img src="./images/d058d267-a8d6-6228-9096-f5898c783e26.png" width="128" height="128" /> | Free Fall | Street Studios | d058d267-a8d6-6228-9096-f5898c783e26 |
 | <img src="./images/f71a0a6b-af33-3a0c-c8d5-b0e51e994d5f.png" width="128" height="128" /> | Free Hugs | Aypierre | f71a0a6b-af33-3a0c-c8d5-b0e51e994d5f |
 | <img src="./images/ba5d9932-cdf7-4257-b225-9c4042403bc9.png" width="128" height="128" /> | Free Hugs! | Oreville Studios | ba5d9932-cdf7-4257-b225-9c4042403bc9 |
@@ -1054,6 +1056,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/507f758c-b438-b47f-ad06-78e8076af62c.png" width="128" height="128" /> | INSANE DANCE | Blocky | 507f758c-b438-b47f-ad06-78e8076af62c |
 | <img src="./images/5fff9daf-b138-df45-e685-7eac28d4aa60.png" width="128" height="128" /> | Icarus Pose | Netherpixel | 5fff9daf-b138-df45-e685-7eac28d4aa60 |
 | <img src="./images/e9ab2d64-615e-7067-1495-c6beb9fa410d.png" width="128" height="128" /> | Ice Dance | Sapphire Studios | e9ab2d64-615e-7067-1495-c6beb9fa410d |
+| <img src="./images/3afdf08a-23c8-4455-a072-51dec273f061.png" width="128" height="128" /> | Ice Dancer | Minecraft | 3afdf08a-23c8-4455-a072-51dec273f061 |
 | <img src="./images/ed6c9b79-9b19-4d18-aa7d-1b37f13109d7.png" width="128" height="128" /> | Ice Skating | Dalibu Studios | ed6c9b79-9b19-4d18-aa7d-1b37f13109d7 |
 | <img src="./images/efb81284-ed1e-139a-e058-9ef35055e04d.png" width="128" height="128" /> | Ice Skating | Fall Studios | efb81284-ed1e-139a-e058-9ef35055e04d |
 | <img src="./images/88b3e48d-2738-0ff3-a5fc-af1c7e3739fa.png" width="128" height="128" /> | Iconic Dance | Piki Studios | 88b3e48d-2738-0ff3-a5fc-af1c7e3739fa |
@@ -1772,6 +1775,7 @@ This repository is scheduled to update every 6 hours automatically. A raw versio
 | <img src="./images/51e58a6d-8d6f-9815-8cfe-7e999a98deba.png" width="128" height="128" /> | Snow Angel | CubeCraft Games | 51e58a6d-8d6f-9815-8cfe-7e999a98deba |
 | <img src="./images/2ca1ff13-06ff-60ba-fb21-ac5823374565.png" width="128" height="128" /> | Snow Angels | BDcraft | 2ca1ff13-06ff-60ba-fb21-ac5823374565 |
 | <img src="./images/7b15cc9a-1a65-95f1-22aa-1160b0e3d435.png" width="128" height="128" /> | Snow Star | Tetrascape | 7b15cc9a-1a65-95f1-22aa-1160b0e3d435 |
+| <img src="./images/a7690eb1-ff55-45ce-a823-52887c78a3d9.png" width="128" height="128" /> | Snow Storm | Minecraft | a7690eb1-ff55-45ce-a823-52887c78a3d9 |
 | <img src="./images/b738d2cb-3490-4f14-80b5-ce4fb143de8f.png" width="128" height="128" /> | Snowball Battle | Gamefam | b738d2cb-3490-4f14-80b5-ce4fb143de8f |
 | <img src="./images/025b7308-c01f-da9d-26d0-c31c398464b2.png" width="128" height="128" /> | So happy | Insane Logic | 025b7308-c01f-da9d-26d0-c31c398464b2 |
 | <img src="./images/4a35100e-6aa9-2000-4225-c0a867013d6c.png" width="128" height="128" /> | Soaked | Dalibu Studios | 4a35100e-6aa9-2000-4225-c0a867013d6c |

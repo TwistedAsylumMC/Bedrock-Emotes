@@ -7429,6 +7429,17 @@
     ]
   },
   {
+    "uuid": "3099c0e6-5bab-408f-804e-0ac62d0064c2",
+    "title": "Defrosting",
+    "author": "Minecraft",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c7aa4f37-dcc9-48ad-bc1d-2742f7b33c38/em_embody_zombie_sunburn_thumbnail_0.png",
+    "rarity": "rare",
+    "price": null,
+    "created": "2026-12-18T00:31:44.634Z",
+    "offerId": "ef4256a6-c707-416d-8088-d8f234a21c33",
+    "keywords": null
+  },
+  {
     "uuid": "b41ff405-dfdf-d123-0a9e-5f314ed2efde",
     "title": "Delicious Day",
     "author": "Lore Studios",
@@ -11451,6 +11462,17 @@
     ]
   },
   {
+    "uuid": "9cf776af-20a9-40de-babf-7c5cd8476347",
+    "title": "Fox Dive",
+    "author": "Minecraft",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/4b25fc47-e4cf-45c9-804f-1044ac580134/em_embody_snow_plant_thumbnail_0.png",
+    "rarity": "rare",
+    "price": null,
+    "created": "2026-12-18T00:37:41.726Z",
+    "offerId": "1d91cac4-4201-4a3a-9bcc-787e97c89410",
+    "keywords": null
+  },
+  {
     "uuid": "d058d267-a8d6-6228-9096-f5898c783e26",
     "title": "Free Fall",
     "author": "Street Studios",
@@ -15439,6 +15461,17 @@
     "price": 310,
     "created": "2024-02-15T17:09:36.799Z",
     "offerId": "bc9aea91-bf4b-43a8-bac6-2be55975e767",
+    "keywords": null
+  },
+  {
+    "uuid": "3afdf08a-23c8-4455-a072-51dec273f061",
+    "title": "Ice Dancer",
+    "author": "Minecraft",
+    "image": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/7b4e89f5-ecdb-43b8-8103-ea2b36045c69/em_embody_slip_save_slip_thumbnail_0.png",
+    "rarity": "rare",
+    "price": null,
+    "created": "2026-12-18T00:31:45.507Z",
+    "offerId": "e4fd0e09-1fb4-4fac-b1ec-dc7dbc4b7ab7",
     "keywords": null
   },
   {
@@ -25695,6 +25728,17 @@
       "Animation",
       "Animated"
     ]
+  },
+  {
+    "uuid": "a7690eb1-ff55-45ce-a823-52887c78a3d9",
+    "title": "Snow Storm",
+    "author": "Minecraft",
+    "image": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/2a25ce57-51e2-4a83-8d17-d31469375898/em_embody_snowball_throw_thumbnail_0.png",
+    "rarity": "rare",
+    "price": null,
+    "created": "2026-12-18T00:31:32.377Z",
+    "offerId": "d818851a-2f59-4f44-b8e6-c97da0392115",
+    "keywords": null
   },
   {
     "uuid": "b738d2cb-3490-4f14-80b5-ce4fb143de8f",
